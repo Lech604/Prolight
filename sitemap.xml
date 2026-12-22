@@ -2,28 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://prolightsolutions.pl/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://prolightsolutions.pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prolightsolutions.pl/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prolightsolutions.pl/"/>
   </url>
   <url>
     <loc>https://prolightsolutions.pl/en/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://prolightsolutions.pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prolightsolutions.pl/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prolightsolutions.pl/"/>
   </url>
   <url>
     <loc>https://prolightsolutions.pl/aktualnosci.html</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://prolightsolutions.pl/aktualnosci.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prolightsolutions.pl/en/news.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prolightsolutions.pl/aktualnosci.html"/>
   </url>
   <url>
     <loc>https://prolightsolutions.pl/en/news.html</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://prolightsolutions.pl/aktualnosci.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prolightsolutions.pl/en/news.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prolightsolutions.pl/aktualnosci.html"/>
@@ -75,6 +75,10 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://prolightsolutions.pl/uslugi/modernizacja-oswietlenia/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prolightsolutions.pl/en/services/lighting-control-upgrades/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prolightsolutions.pl/uslugi/modernizacja-oswietlenia/"/>
+  </url>
+  <url>
+    <loc>https://prolightsolutions.pl/aktualnosci/infinity-wroclaw/</loc>
+    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://prolightsolutions.pl/aktualnosci/toyota-bemowo/</loc>
