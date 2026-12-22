@@ -90,7 +90,7 @@ const PROLIGHT_POSTS = [
 **System w liczbach**
 * 3 sterowniki Vertex
 * 9 linii DALI
-* 388 zasilaczy LED w oprawachnie ma
+* 388 opraw LED
 * 57 czujników obecności
 * 39 paneli przyciskowych
 **Łącznie 484 urządzenia** skonfigurowane i uruchomione w jednym, spójnie zarządzanym systemie.
