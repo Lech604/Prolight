@@ -1,5 +1,5 @@
-# Po każdej zmianie wpisów, kontaktów, zdjęć lub szablonu GitHub sam
-# przebudowuje strony wpisów, listę aktualności, stronę główną i sitemap.xml
+# Po każdej zmianie wpisów, usług, kontaktów, zdjęć lub szablonów GitHub sam
+# przebudowuje strony wpisów, strony usług, listę aktualności, stronę główną i sitemap.xml
 # (skrypt narzedzia/generuj-strony.js) i zapisuje wynik w tej samej gałęzi.
 # Gdy w posts-data.js jest błąd, w zakładce Actions pojawi się czerwony krzyżyk
 # z opisem, co poprawić – strona zostaje wtedy w poprzedniej, działającej wersji.
@@ -7,14 +7,18 @@ name: Generuj strony
 
 on:
   push:
-    branches: [main, dev]
+    branches: [main, dev, dev_en]
     paths:
       - posts-data.js
       - kontakty.js
+      - uslugi-data.js
       - wpisy.js
       - szablon-wpisu.html
+      - szablon-uslugi.html
       - index.html
       - aktualnosci.html
+      - en/index.html
+      - en/news.html
       - zdjecia/**
       - narzedzia/**
       - .github/workflows/generuj-strony.yml
@@ -40,7 +44,7 @@ jobs:
         run: node narzedzia/generuj-strony.js
       - name: Zapisz zmiany
         run: |
-          git add -A aktualnosci aktualnosci.html index.html sitemap.xml
+          git add -A aktualnosci uslugi en aktualnosci.html index.html sitemap.xml
           if git diff --cached --quiet; then
             echo "Brak zmian."
             exit 0
@@ -50,9 +54,9 @@ jobs:
           git commit -m "Automatyczna aktualizacja stron wpisów"
           git push
       # Zapis zrobiony przez automat sam nie uruchamia publikacji GitHub Pages,
-      # dlatego trzeba ją zlecić osobno (strona publikuje się tylko z main).
+      # dlatego trzeba ją zlecić osobno (gałąź publikacji: Settings → Pages).
       - name: Opublikuj stronę
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/dev_en'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api --method POST "repos/${{ github.repository }}/pages/builds"
