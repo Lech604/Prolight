@@ -22,6 +22,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: generuj-strony-${{ github.ref }}
@@ -48,3 +49,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Automatyczna aktualizacja stron wpisów"
           git push
+      # Zapis zrobiony przez automat sam nie uruchamia publikacji GitHub Pages,
+      # dlatego trzeba ją zlecić osobno (strona publikuje się tylko z main).
+      - name: Opublikuj stronę
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"
