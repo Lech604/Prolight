@@ -91,6 +91,31 @@ const PROLIGHT_CATEGORIES = [
 
 const PROLIGHT_POSTS = [
 
+    {
+      id: "infinity-wroclaw",
+      date: "2026-11-22",
+      category: "realizacja",
+      title: "Infinity Wrocław - uruchomienie systemu",
+      excerpt:`**Infinity Wrocław: 484 urządzenia pod kontrolą jednego systemu**
+
+**System w liczbach**
+* 3 sterowniki Vertex
+* 9 linii DALI
+* 388 opraw LED
+* 57 czujników obecności
+* 39 paneli przyciskowych
+**Łącznie 484 urządzenia** skonfigurowane i uruchomione w jednym, spójnie zarządzanym systemie.
+Skonfigurowaliśmy i uruchomiliśmy system sterowania oświetleniem na piętrze biurowca Infinity we Wrocławiu. 
+To przestrzeń o bardzo różnych potrzebach: od sal konferencyjnych i focus roomów, przez kuchnię z town hallem, po korytarze. Każda z tych stref ma własną logikę sterowania. 
+Największa z nich, kuchnia z town hallem, to 15 grup oświetleniowych i 6 paneli.
+**Obiekt**
+Infinity to siedmiokondygnacyjny biurowiec przy ul. Legnickiej 16, w pobliżu placu Jana Pawła II. 
+Oferuje blisko 22 000 m² powierzchni najmu, a jego bryła nawiązuje do znaku nieskończoności.
+Więcej o budynku na [stronie Inżyniera Budownictwa](https://inzynierbudownictwa.pl/infinity-we-wroclawiu-oddany-do-uzytkowania/).`,
+      opis: "Uruchomienie systemu sterowania oświetleniem w biurowcu Infinity we Wrocławiu: 3 sterowniki Vertex, 9 linii DALI i 484 urządzenia na jednym piętrze.",
+      image: ["infinity-1.jpg"]
+   },
+
      {
       id: "toyota-bemowo",
       date: "2026-10-21",
